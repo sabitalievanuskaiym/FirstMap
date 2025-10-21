@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Replace with your actual Google Maps API key -->
+    <string name="google_maps_key">AIzaSyB059U4Mqs39uo0Ptw9jhiv6VNmDtY0_Ac</string>
+</resources>
+
+
